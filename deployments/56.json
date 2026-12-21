@@ -1,0 +1,91 @@
+{
+  "network": "bsc",
+  "chainId": 56,
+  "deployedAt": "2026-12-20T22:31:40.757Z",
+  "deployer": "0x0EF9a40C6561ad47425938De05391f17c69A400F",
+  "vault": "0xB63763a285335B1Cc087C36c95983a8dF279cd58",
+  "pool": "0xdB8F2C07EfADb1748938dE777CFB007b05733acA",
+  "usdc": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
+  "mockUsdcDeployed": false,
+  "reserveTreasury": "0x0EF9a40C6561ad47425938De05391f17c69A400F",
+  "reserveBps": 2500,
+  "usdcSplit": {
+    "reserveBps": 2500,
+    "poolBps": 7500
+  },
+  "bnbModel": "treasury-managed-100%",
+  "minimums": {
+    "BNB": "5",
+    "USDC": "2500"
+  },
+  "owner": "0x0EF9a40C6561ad47425938De05391f17c69A400F",
+  "deployTxHash": "0xec7ec773f3fa9d310e8ebb73b1ea82c3a3128f20f7bd457cc19bc84d832d3930",
+  "terms": [
+    {
+      "termId": 0,
+      "asset": "BNB",
+      "durationDays": 90,
+      "min": "5",
+      "cap": "500",
+      "txHash": "0x255f838b0afa0c429682364b74e3afb7df1db903851a8f769430a139322c3701"
+    },
+    {
+      "termId": 1,
+      "asset": "BNB",
+      "durationDays": 180,
+      "min": "5",
+      "cap": "500",
+      "txHash": "0x8837dea67526e7d9bb4ba71c0beeef8458398c46bcbd5d8c66d5940a575089f8"
+    },
+    {
+      "termId": 2,
+      "asset": "BNB",
+      "durationDays": 365,
+      "min": "5",
+      "cap": "500",
+      "txHash": "0x81c43de213ae7c4e86ac15ee7a76b97a08652548886795aee71d9dc67408084e"
+    },
+    {
+      "termId": 3,
+      "asset": "BNB",
+      "durationDays": 730,
+      "min": "5",
+      "cap": "500",
+      "txHash": "0xeb1f988a9cb7c6ad77173bf8009ef5cd424c428c4f74182a2c2ee024c273743d"
+    },
+    {
+      "termId": 4,
+      "asset": "USDC",
+      "durationDays": 90,
+      "min": "2500",
+      "cap": "250000",
+      "txHash": "0xe926a561ff1b6ed083e622ebd572cc0902814c25ecbd08bfd7e7b38799bc29cf"
+    },
+    {
+      "termId": 5,
+      "asset": "USDC",
+      "durationDays": 180,
+      "min": "2500",
+      "cap": "250000",
+      "txHash": "0x18f9b2fa54e66076763ba7761e9df74124db5aa85b45d5b142ca5775c719ed24"
+    },
+    {
+      "termId": 6,
+      "asset": "USDC",
+      "durationDays": 365,
+      "min": "2500",
+      "cap": "250000",
+      "txHash": "0xb95bcab21db6bbde9311d36ebd5b98d9fe7005df33b9cd202a44cdbbc413ee1a"
+    },
+    {
+      "termId": 7,
+      "asset": "USDC",
+      "durationDays": 730,
+      "min": "2500",
+      "cap": "250000",
+      "txHash": "0x4889bf6f1e3c829da3c9f014bba6806a145b9c2fcb9ff1198a87bc223db3fb8e"
+    }
+  ],
+  "termsConfigured": true,
+  "deployedVia": "metamask-deploy-page"
+}
