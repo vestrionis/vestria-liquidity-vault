@@ -1,5 +1,10 @@
 # Vestria Liquidity Vault — source & security review folder
 
+> **Vestrionis (vestrionis.io)** is an on-chain capital platform with **Reserve**, **Vector** and **Stake** strategies across Ethereum, Base and Solana, the live **Vestria Liquidity Vault** on BNB Smart Chain, and the **Vestria (VRIA)** utility token for Proof of Clarity.
+>
+> **Security audits and automated security reviews:** https://vestrionis.io/audits.html — four public automated reviews with primary report links: Slither (0 Critical, 0 High), Cyberscan AI by Cyberscope (Vault security score 100%, 0 issues), Dedaub Tok{In} (27/27 checks passed) and GoPlus Security (no honeypot, 0% tax).
+
+
 [![Slither: 0 Critical, 0 High](audit/automated/2026-12-21-slither/badge-slither.svg)](audit/automated/2026-12-21-slither/AUTOMATED-ANALYSIS-REPORT.md) [![Cyberscan AI (Cyberscope): 0 Critical, 0 High](audit/automated/2026-12-21-cyberscope-cyberscan/badge-cyberscan.svg)](audit/automated/2026-12-21-cyberscope-cyberscan/SUMMARY.md) [![Dedaub Tok{In}: 27/27 checks passed (VRIA token)](audit/automated/2026-12-21-dedaub-tokin/badge-tokin.svg)](audit/automated/2026-12-21-dedaub-tokin/SUMMARY.md) [![GoPlus Security: no honeypot, 0% tax (VRIA token)](audit/automated/2026-12-21-goplus/badge-goplus.svg)](audit/automated/2026-12-21-goplus/SUMMARY.md)
 
 > Automated security analyses of the source-verified contracts (commit `7e44de5`, 21 Dec 2026) and the Vestria (VRIA) token.
