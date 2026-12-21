@@ -1,0 +1,35 @@
+{
+  "name": "vestrionis-liquidity-vault",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vestria Liquidity Vault - fixed-term BNB/USDC deposits with non-transferable receipt NFTs, immediate-start lock, 100% deposit return at maturity (USDC: 75% pool + 25% liquidity reserve; BNB: 100% treasury-managed) and optional operator-funded earnings. Min 5 BNB / 2,500 USDC.",
+  "license": "UNLICENSED",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:bsc-testnet": "hardhat run scripts/deploy.cjs --network bscTestnet",
+    "deploy:bsc": "hardhat run scripts/deploy.cjs --network bsc",
+    "check:deployment": "hardhat run scripts/check-deployment.cjs",
+    "testnet:mint-usdc": "hardhat run scripts/testnet-mint-usdc.cjs --network bscTestnet",
+    "export:abi": "node scripts/export-abi.cjs",
+    "admin:dev": "vite --config admin/vite.config.js",
+    "admin:build": "vite build --config admin/vite.config.js",
+    "admin:preview": "vite preview --config admin/vite.config.js",
+    "customer:dev": "vite --config customer/vite.config.js",
+    "customer:build": "vite build --config customer/vite.config.js",
+    "customer:preview": "vite preview --config customer/vite.config.js"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.6.1"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "2.0.8",
+    "@nomicfoundation/hardhat-ethers": "3.0.8",
+    "chai": "4.5.0",
+    "dotenv": "16.4.7",
+    "ethers": "6.17.0",
+    "hardhat": "2.30.0",
+    "solc": "0.8.24",
+    "vite": "6.4.6"
+  }
+}
