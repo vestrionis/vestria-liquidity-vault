@@ -42,6 +42,8 @@ Out of scope / test-only: `contracts/mocks/MockUSDC.sol`, `contracts/mocks/Reent
 
 - `npx hardhat test` — 15 passing tests (see `test/VestriaLiquidityVault.test.cjs`).
 - Self-run Slither 0.11.6 static analysis (21 Dec 2026): 0 Critical, 0 High; 5 Medium (`incorrect-equality` fee-on-transfer guards — intentional), 2 Low (`timestamp` maturity checks — expected), 2 Informational (`low-level-calls` native transfers — intentional). Report and triage: `audit/automated/2026-12-21-slither/AUTOMATED-ANALYSIS-REPORT.md`.
+- **Cyberscan AI (Cyberscope) automated AI analysis** (21 Dec 2026): VestriaLiquidityVault — security score 100%, 0 issues (0 Critical, 0 High, 0 Medium, 0 Low, 0 Informative); VestriaLiquidityPool — 0 Critical, 0 High, 2 Medium (`STRICT_EQ_DEPOSIT`, `STRICT_EQ_WITHDRAW`: strict equality checks on token transfer amounts that intentionally reject fee-on-transfer tokens — documented design), security score 88%. Reports: `audit/automated/2026-12-21-cyberscope-cyberscan/`.
+- **Dedaub Tok{In} automated token scan — Vestria (VRIA) on BNB Smart Chain** (token-level bytecode scan, not the vault contracts): 27 of 27 checks passed, 0 flags; source available, owner renounced, 0% buy/sell tax. Public report: https://tokin.dedaub.com/scan/binance/0x2abe412185365e04ba3998c894fc616ee58e8b89 — summary: `audit/automated/2026-12-21-dedaub-tokin/`.
 
 ## Important disclaimers
 
