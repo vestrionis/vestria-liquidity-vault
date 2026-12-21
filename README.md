@@ -1,6 +1,6 @@
 # Vestria Liquidity Vault — source & security review folder
 
-[![Slither: 0 Critical, 0 High](audit/automated/2026-12-21-slither/badge-slither.svg)](audit/automated/2026-12-21-slither/AUTOMATED-ANALYSIS-REPORT.md) [![Cyberscan AI (Cyberscope): 0 Critical, 0 High](audit/automated/2026-12-21-cyberscope-cyberscan/badge-cyberscan.svg)](audit/automated/2026-12-21-cyberscope-cyberscan/SUMMARY.md) [![Dedaub Tok{In}: 27/27 checks passed (VRIA token)](audit/automated/2026-12-21-dedaub-tokin/badge-tokin.svg)](audit/automated/2026-12-21-dedaub-tokin/SUMMARY.md)
+[![Slither: 0 Critical, 0 High](audit/automated/2026-12-21-slither/badge-slither.svg)](audit/automated/2026-12-21-slither/AUTOMATED-ANALYSIS-REPORT.md) [![Cyberscan AI (Cyberscope): 0 Critical, 0 High](audit/automated/2026-12-21-cyberscope-cyberscan/badge-cyberscan.svg)](audit/automated/2026-12-21-cyberscope-cyberscan/SUMMARY.md) [![Dedaub Tok{In}: 27/27 checks passed (VRIA token)](audit/automated/2026-12-21-dedaub-tokin/badge-tokin.svg)](audit/automated/2026-12-21-dedaub-tokin/SUMMARY.md) [![GoPlus Security: no honeypot, 0% tax (VRIA token)](audit/automated/2026-12-21-goplus/badge-goplus.svg)](audit/automated/2026-12-21-goplus/SUMMARY.md)
 
 > Automated security analyses of the source-verified contracts (commit `7e44de5`, 21 Dec 2026) and the Vestria (VRIA) token.
 
@@ -44,6 +44,8 @@ Out of scope / test-only: `contracts/mocks/MockUSDC.sol`, `contracts/mocks/Reent
 - Self-run Slither 0.11.6 static analysis (21 Dec 2026): 0 Critical, 0 High; 5 Medium (`incorrect-equality` fee-on-transfer guards — intentional), 2 Low (`timestamp` maturity checks — expected), 2 Informational (`low-level-calls` native transfers — intentional). Report and triage: `audit/automated/2026-12-21-slither/AUTOMATED-ANALYSIS-REPORT.md`.
 - **Cyberscan AI (Cyberscope) automated AI analysis** (21 Dec 2026): VestriaLiquidityVault — security score 100%, 0 issues (0 Critical, 0 High, 0 Medium, 0 Low, 0 Informative); VestriaLiquidityPool — 0 Critical, 0 High, 2 Medium (`STRICT_EQ_DEPOSIT`, `STRICT_EQ_WITHDRAW`: strict equality checks on token transfer amounts that intentionally reject fee-on-transfer tokens — documented design), security score 88%. Reports: `audit/automated/2026-12-21-cyberscope-cyberscan/`.
 - **Dedaub Tok{In} automated token scan — Vestria (VRIA) on BNB Smart Chain** (token-level bytecode scan, not the vault contracts): 27 of 27 checks passed, 0 flags; source available, owner renounced, 0% buy/sell tax. Public report: https://tokin.dedaub.com/scan/binance/0x2abe412185365e04ba3998c894fc616ee58e8b89 — summary: `audit/automated/2026-12-21-dedaub-tokin/`.
+
+- **GoPlus Security automated token risk scan — Vestria (VRIA) on BNB Smart Chain** (token-level, not the vault contracts): no honeypot, 0% buy/sell/transfer tax, open source, not mintable, no proxy, no blacklist/pausable, hidden owner = no, external call = no. Public API result: https://api.gopluslabs.io/api/v1/token_security/56?contract_addresses=0x2abe412185365e04ba3998c894fc616ee58e8b89 — summary: `audit/automated/2026-12-21-goplus/`.
 
 ## Important disclaimers
 
