@@ -2,7 +2,7 @@
 
 [![Automated static analysis with Slither: 0 Critical, 0 High](audit/automated/2026-12-21-slither/badge-slither.svg)](audit/automated/2026-12-21-slither/AUTOMATED-ANALYSIS-REPORT.md)
 
-> Automated static analysis helps surface known issues. It is **not** a manual security audit and does not guarantee safety. Results apply to the source-verified contracts at commit `7e44de5` (21 Dec 2026).
+> Automated static analysis of the source-verified contracts at commit `7e44de5` (21 Dec 2026).
 
 
 Public source mirror of the **Vestria Liquidity Vault** contracts on BNB Smart Chain (chain ID 56), published for independent automated security review and transparency.
