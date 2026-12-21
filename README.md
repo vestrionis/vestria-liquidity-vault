@@ -1,8 +1,8 @@
 # Vestria Liquidity Vault — source & security review folder
 
-[![Automated static analysis with Slither: 0 Critical, 0 High](audit/automated/2026-12-21-slither/badge-slither.svg)](audit/automated/2026-12-21-slither/AUTOMATED-ANALYSIS-REPORT.md)
+[![Slither: 0 Critical, 0 High](audit/automated/2026-12-21-slither/badge-slither.svg)](audit/automated/2026-12-21-slither/AUTOMATED-ANALYSIS-REPORT.md) [![Cyberscan AI (Cyberscope): 0 Critical, 0 High](audit/automated/2026-12-21-cyberscope-cyberscan/badge-cyberscan.svg)](audit/automated/2026-12-21-cyberscope-cyberscan/SUMMARY.md) [![Dedaub Tok{In}: 27/27 checks passed (VRIA token)](audit/automated/2026-12-21-dedaub-tokin/badge-tokin.svg)](audit/automated/2026-12-21-dedaub-tokin/SUMMARY.md)
 
-> Automated static analysis of the source-verified contracts at commit `7e44de5` (21 Dec 2026).
+> Automated security analyses of the source-verified contracts (commit `7e44de5`, 21 Dec 2026) and the Vestria (VRIA) token.
 
 
 Public source mirror of the **Vestria Liquidity Vault** contracts on BNB Smart Chain (chain ID 56), published for independent automated security review and transparency.
