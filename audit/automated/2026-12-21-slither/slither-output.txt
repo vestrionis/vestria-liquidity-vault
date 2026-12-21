@@ -1,0 +1,52 @@
+﻿'npx hardhat clean' running (wd: C:\Users\Vertiqon\OneDrive\Documents\Default Project\vestrionis-liquidity-vault)
+'npx hardhat clean --global' running (wd: C:\Users\Vertiqon\OneDrive\Documents\Default Project\vestrionis-liquidity-vault)
+'npx hardhat compile --force' running (wd: C:\Users\Vertiqon\OneDrive\Documents\Default Project\vestrionis-liquidity-vault)
+slither : INFO:Detectors:
+At line:19 char:1
++ slither . --compile-force-framework hardhat --exclude-dependencies -- ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO:Detectors::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Detector: incorrect-equality
+VestriaLiquidityPool.depositToken(address,uint256) (contracts/VestriaLiquidityPool.sol#44-53) uses a dangerous strict 
+equality:
+	- require(bool,string)(received == amount,unsupported token) (contracts/VestriaLiquidityPool.sol#50)
+VestriaLiquidityPool.withdraw(address,uint256) (contracts/VestriaLiquidityPool.sol#56-71) uses a dangerous strict 
+equality:
+	- require(bool,string)(t.balanceOf(vault) - before == amount,unsupported token) 
+(contracts/VestriaLiquidityPool.sol#68)
+VestriaLiquidityVault._sendAsset(address,address,uint256) (contracts/VestriaLiquidityVault.sol#415-426) uses a 
+dangerous strict equality:
+	- require(bool,string)(token.balanceOf(to) - before == amount,unsupported token) 
+(contracts/VestriaLiquidityVault.sol#424)
+VestriaLiquidityVault.depositToken(uint32,uint256) (contracts/VestriaLiquidityVault.sol#206-218) uses a dangerous 
+strict equality:
+	- require(bool,string)(token.balanceOf(address(this)) - before == amount,unsupported token) 
+(contracts/VestriaLiquidityVault.sol#216)
+VestriaLiquidityVault.fundEarningsToken(uint32,uint256) (contracts/VestriaLiquidityVault.sol#269-283) uses a dangerous 
+strict equality:
+	- require(bool,string)(token.balanceOf(address(this)) - before == amount,unsupported token) 
+(contracts/VestriaLiquidityVault.sol#280)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#dangerous-strict-equalities
+INFO:Detectors:
+Detector: timestamp
+VestriaLiquidityVault.redeem(uint256) (contracts/VestriaLiquidityVault.sol#225-247) uses timestamp for comparisons
+	Dangerous comparisons:
+	- require(bool,string)(d.status == Status.Active,not active) (contracts/VestriaLiquidityVault.sol#227)
+	- require(bool,string)(block.timestamp >= d.maturity,locked) (contracts/VestriaLiquidityVault.sol#229)
+	- require(bool,string)(earnings >= d.principal,payout not funded) (contracts/VestriaLiquidityVault.sol#235)
+VestriaLiquidityVault._statusText(VestriaLiquidityVault.Deposit) (contracts/VestriaLiquidityVault.sol#459-462) uses 
+timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp >= d.maturity (contracts/VestriaLiquidityVault.sol#461)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+INFO:Detectors:
+Detector: low-level-calls
+Low level call in VestriaLiquidityPool.withdraw(address,uint256) (contracts/VestriaLiquidityPool.sol#56-71):
+	- (ok,None) = address(vault).call{value: amount}() (contracts/VestriaLiquidityPool.sol#62)
+Low level call in VestriaLiquidityVault._sendAsset(address,address,uint256) 
+(contracts/VestriaLiquidityVault.sol#415-426):
+	- (ok,None) = address(to).call{value: amount}() (contracts/VestriaLiquidityVault.sol#418)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+INFO:Slither:. analyzed (32 contracts with 102 detectors), 9 result(s) found
