@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="46" viewBox="0 0 176 46" role="img" aria-label="ARDAX SafeScan automated token scan of Vestria (VRIA): Safety Score 100/100, low risk">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1a36"/>
+      <stop offset="1" stop-color="#070f22"/>
+    </linearGradient>
+    <linearGradient id="ic" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67f0cc"/>
+      <stop offset="1" stop-color="#4f8dff"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="175" height="45" rx="9" fill="url(#bg)" stroke="#2b4a80"/>
+  <circle cx="22" cy="23" r="11" fill="#0f2a3a" stroke="url(#ic)" stroke-width="1.6"/>
+  <path d="M17 23.4l3.4 3.4 6.6-7" fill="none" stroke="#8ff5dc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="40" y="19" font-family="Segoe UI, Arial, sans-serif" font-size="7.2" font-weight="700" letter-spacing="0.6" fill="#8cd4ff">ARDAX SAFESCAN · VRIA</text>
+  <text x="40" y="32" font-family="Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#f2f8ff">100/100 · Low risk</text>
+</svg>
